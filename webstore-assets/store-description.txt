@@ -2,7 +2,7 @@ Rewrite weak AI prompts before you send them.
 
 plenz is a free, open-source AI prompt refiner for Chrome. It checks your prompt as you type in ChatGPT, Claude, Gemini, and Perplexity, rewrites it on demand, and shows you every change before you send. You get better answers on the first try, with less back-and-forth.
 
-Use Chrome's built-in Gemini Nano model with no API key, or bring your own key from OpenAI, Anthropic, Google Gemini, Mistral, Groq, OpenRouter, or a local model.
+Use Chrome's built-in Gemini Nano model with no API key, or bring your own API key from the AI provider you already use, or a local model.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 WHAT PLENZ DOES
@@ -30,12 +30,7 @@ Press Ctrl+Shift+Enter (Cmd+Shift+Enter on Mac) to refine. Accept or dismiss wit
 WORKS WHERE YOU ALREADY WRITE
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-plenz runs inside:
-• ChatGPT
-• Claude
-• Gemini
-• Perplexity
-• Any other site you turn it on for from the popup
+plenz works on the most popular AI chat sites out of the box, and on any other site you turn it on for from the popup.
 
 No separate prompt editor and no copying between tabs. It works in the chat box you're already typing in.
 
@@ -45,7 +40,7 @@ NO API KEY NEEDED, OR BRING YOUR OWN
 
 On-device: If your Chrome supports Gemini Nano, plenz refines prompts on your computer. No key, no cost, and the prompt never leaves your device.
 
-Bring Your Own Key (BYOK): Connect OpenAI, Anthropic, Google Gemini, Mistral, Groq, OpenRouter, or any custom, local, or self-hosted endpoint. Your provider bills you directly at their standard rates. plenz adds no markup.
+Bring Your Own Key (BYOK): Connect a key from a major AI provider, or point plenz at any custom, local, or self-hosted endpoint. Your provider bills you directly at their standard rates. plenz adds no markup.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 HOW TO START
@@ -53,7 +48,7 @@ HOW TO START
 
 1. Add plenz to Chrome.
 2. The welcome page helps you pick a model: Chrome's on-device model, or your own API key.
-3. Open ChatGPT, Claude, Gemini, or Perplexity and start typing.
+3. Open your AI chat and start typing.
 4. Click the badge or press Ctrl+Shift+Enter to refine. Review the changes and accept.
 
 Setup takes about a minute.
@@ -75,7 +70,7 @@ WHO IT'S FOR
 plenz is for anyone who uses AI chat every day and wants better output without learning prompt engineering:
 
 • Developers using AI for coding, debugging, and documentation
-• Marketers and writers drafting content with ChatGPT or Claude
+• Marketers and writers drafting content with AI
 • Founders and operators planning, researching, and writing internal docs
 • Researchers and analysts who need specific, structured answers
 • Students and anyone tired of rewriting the same prompt three times
@@ -91,13 +86,13 @@ Q: Do I need an API key?
 A: No, if your Chrome supports the built-in Gemini Nano model. Otherwise, add a key from any supported provider.
 
 Q: Does plenz send my prompts to its own server?
-A: No. Prompts go only to the model you choose, or stay on your device with Gemini Nano. Signing in is optional and only used for saving prompts in the Prompt Gallery and Cloud Sync.
+A: No. Prompts go only to the model you choose, or stay on your device with the on-device model. Signing in is optional and only used for saving prompts in the Prompt Gallery and Cloud Sync.
 
 Q: Which AI chat sites does it work on?
-A: ChatGPT, Claude, Gemini, and Perplexity out of the box. You can turn it on for any other site from the popup.
+A: The most popular AI chat sites work out of the box. You can turn it on for any other site from the popup.
 
 Q: Which model does it use to rewrite prompts?
-A: The one you pick: Gemini Nano on your device, a model from OpenAI, Anthropic, Google, Mistral, Groq, or OpenRouter, or your own local or self-hosted model.
+A: The one you pick: Chrome's on-device model, a model from your cloud AI provider, or your own local or self-hosted model.
 
 Q: Will it change my prompt without asking?
 A: No. plenz shows every change as a diff. Nothing is replaced until you accept it.
